@@ -1,6 +1,6 @@
 # Basestation: product decisions
 
-**Status:** v0.2, approved ("go") with the changes below · **Owner:** you (product) · **Build:** Claude
+**Status:** v0.2, approved ("go") with the changes below · **Owner:** you (product)
 
 Basestation makes a fresh Mac feel like your old one: same apps, tools, settings, AI-coding setup and files. You run one command, and it doesn't carry over years of clutter.
 
